@@ -56,7 +56,7 @@ Product listings on e-commerce websites are spread across dozens of paginated HT
 ## 7. Project Structure
 
 ```text
-CodeAlpha_Product_Data_Scraper/
+CodeAlpha_Web_Scraping/
 ├── data/
 │   ├── raw/
 │   │   └── books_data.csv              # Raw scraped dataset (1,000 x 5)
